@@ -1,0 +1,9 @@
+# Output của từng lần chạy (video tải về, video render, ảnh tạm) - không đưa lên git
+projects/*
+!projects/.gitkeep
+
+*.mp4
+*.mkv
+*.webm
+*.flv
+__pycache__/
